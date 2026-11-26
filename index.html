@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>⚡ ДАНИЛО ПАРОЛА — МЕР НОВГОРОД-СІВЕРСЬКОГО (МЕГА ПОТУЖНО) ⚡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;700;900&family=Unbounded:wght@600;800;900&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Meme Marquee -->
+  <div class="marquee-bar" aria-hidden="true">
+    <div class="marquee-track">
+      <span>⚡ ТЕРМІНОВА ПОТУЖНІСТЬ ⚡</span>
+      <span>🥤 РЕВО ПО 2 ГРН В КОЖЕН ДВІР 🥤</span>
+      <span>🖤 КУЧА СТРІПУХ З АЛЬТУХАМИ 🖤</span>
+      <span>🔥 ЛЬОХА ПОТУЖНИЙ СХВАЛЮЄ 🔥</span>
+      <span>🏛️ НОВГОРОД-СІВЕРСЬКИЙ ВСТАЄ З КОЛІН (І ЙДЕ В СТРІПУХУ) 🏛️</span>
+      <span>⚡ ТЕРМІНОВА ПОТУЖНІСТЬ ⚡</span>
+      <span>🥤 РЕВО ПО 2 ГРН В КОЖЕН ДВІР 🥤</span>
+      <span>🖤 КУЧА СТРІПУХ З АЛЬТУХАМИ 🖤</span>
+      <span>🔥 ЛЬОХА ПОТУЖНИЙ СХВАЛЮЄ 🔥</span>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <div class="brand-crest">⚡</div>
+        <div class="brand-text">
+          <span class="brand-name">ПАРОЛА 2026</span>
+          <span class="brand-role">СІГМА-МЕР НОВГОРОД-СІВЕРСЬКОГО</span>
+        </div>
+      </a>
+
+      <nav class="main-nav">
+        <a href="#lore">Лор кандидата</a>
+        <a href="#promises">Обіцянки (база)</a>
+        <a href="#revo-calc">Калькулятор Рево</a>
+        <a href="#lyoha">Льоха Потужний</a>
+        <a href="#vote" class="nav-cta">🔥 ЗАРЯДИТИ ГОЛОС</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="meme-badge">🏆 УРОДЖЕНЕЦЬ М. НОВГОРОД-СІВЕРСЬКИЙ • LVL 999</div>
+          <h1>
+            ДАНИЛО<br />
+            <span class="neon-text">«ПАРОЛА»</span><br />
+            ГЕННАДІЙОВИЧ
+          </h1>
+          <p class="hero-lead">
+            Єдиний кандидат у мери, який не чеше про асфальт і труби, а реально знає,
+            що треба району: <strong>куча стріпух з альтухами</strong> та
+            <strong>Рево по 2 гривні</strong>. Без води. Тільки чиста потужність.
+          </p>
+
+          <div class="hero-actions">
+            <button type="button" class="btn btn-mega" id="powerBtn">
+              ⚡ НАТИСНИ ДЛЯ ПОТУЖНОСТІ (<span id="powerLevel">100</span>%)
+            </button>
+            <a href="#promises" class="btn btn-outline">👀 ЧИТАТИ БАЗУ</a>
+          </div>
+
+          <div class="potuzhnist-bar-wrap">
+            <div class="potuzhnist-label">
+              <span>ІНДЕКС ПОТУЖНОСТІ КАМПАНІЇ:</span>
+              <strong id="powerStatus">СТАНДАРТНА БАЗА</strong>
+            </div>
+            <div class="potuzhnist-track">
+              <div class="potuzhnist-fill" id="powerFill" style="width: 55%;"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-portrait-wrap">
+          <div class="portrait-card" id="portraitCard">
+            <div class="portrait-img-box">
+              <img
+                src="assets/candidate.jpg"
+                alt="Гігачад Данило Парола"
+                class="portrait-img"
+              />
+              <div class="laser-overlay" id="laserOverlay" aria-hidden="true"></div>
+              <div class="sigma-stamp">100% БАЗА</div>
+            </div>
+            <div class="portrait-footer">
+              <div>
+                <div class="p-name">Данило Парола Геннадійович</div>
+                <div class="p-sub">Майбутній мер • Народився в Новгород-Сіверському</div>
+              </div>
+              <button type="button" class="btn-sigma" id="sigmaToggle">
+                😎 СІГМА-ФІЛЬТР
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lore -->
+    <section class="section" id="lore">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">📖 ЛОР КАНДИДАТА</span>
+          <h2>Хто такий Даня Парола і чого він такий потужний?</h2>
+        </div>
+
+        <div class="lore-grid">
+          <div class="lore-card">
+            <div class="lore-emoji">🍼</div>
+            <h3>Корінний Новгород-Сіверський тіп</h3>
+            <p>
+              Народився прямо в м. Новгород-Сіверський. Знає кожну лавочку, кожен кіоск
+              і де продають найтепліше пиво, тому йде в мери, щоб навести суєту
+              на максималках.
+            </p>
+          </div>
+          <div class="lore-card">
+            <div class="lore-emoji">🖤</div>
+            <h3>Амбасадор альтух</h3>
+            <p>
+              Поки інші депутати будують фонтани за 10 мільйонів, Данило Геннадійович
+              розуміє справжню культурну цінність — місту критично не вистачає
+              стріпух із готичними альтухами.
+            </p>
+          </div>
+          <div class="lore-card">
+            <div class="lore-emoji">🥤</div>
+            <h3>Гроза дорогого Рево</h3>
+            <p>
+              Побачив цінник 55 грн в магазині і сказав: «Хватить це терпіть!».
+              Першим указом на посаді мера — залізобетонні 2 грн за банку.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Meme Promises -->
+    <section class="section promises-section" id="promises">
+      <div class="container">
+        <div class="section-head centered">
+          <span class="eyebrow">📜 ПЕРЕДВИБОРЧА ПРОГРАМА</span>
+          <h2>Обіцянки, за які не соромно перед пацанами</h2>
+        </div>
+
+        <div class="promises-grid">
+          <article class="promise-card hot">
+            <div class="promise-tag">Пункт #1 • ПРІОРИТЕТ 1000%</div>
+            <h3>Куча стріпух с альтухами 💅🖤</h3>
+            <p>
+              Будівництво мережі елітних і народних стріп-клубів у кожному районі
+              Новгород-Сіверського. Головний дресс-код для персоналу — альтухи,
+              чокери, підводка і настрій на мільйон.
+            </p>
+            <ul>
+              <li>Вхід за пропискою Новгород-Сіверського — БЕЗКОШТОВНО;</li>
+              <li>Музика: від фонку до 2007-го року;</li>
+              <li>Окремий VIP-столик для Льохи Потужного.</li>
+            </ul>
+          </article>
+
+          <article class="promise-card hot">
+            <div class="promise-tag">Пункт #2 • СОЦІАЛЬНИЙ ШОК</div>
+            <h3>Рево по 2 гривні (НЕ КЛІКБЕЙТ) 🥤💸</h3>
+            <p>
+              Муніципальна ціна 2,00 ₴ за банку класичного або вишневого REVO.
+              Якщо продавець спробує взяти 2,50 ₴ — приїжджає муніципальна
+              бригада швидкого реагування.
+            </p>
+            <ul>
+              <li>Прямі поставки з заводу прямо під мерію;</li>
+              <li>Безкоштовна заміна теплого Рево на холодне;</li>
+              <li>Бонус: кожна 10-та банка за 1 гривню (по п'ятницях).</li>
+            </ul>
+          </article>
+
+          <article class="promise-card">
+            <div class="promise-tag">Пункт #3 • КІБЕРПАНК 2026</div>
+            <h3>RGB-підсвітка ям та 5G на районі 🚧✨</h3>
+            <p>
+              Асфальт класти довго, а тусити треба вже зараз. Тому кожна яма на дорогах
+              міста отримає неонову RGB-підсвітку і QR-код зі знижкою в стріпуху.
+            </p>
+            <ul>
+              <li>Швидкий Wi-Fi біля кожного кіоску з Рево;</li>
+              <li>Пам’ятник банці Рево на центральній площі;</li>
+              <li>Вихідний день щоразу, коли у мера гарний настрій.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- REVO Calculator -->
+    <section class="section" id="revo-calc">
+      <div class="container">
+        <div class="calc-box">
+          <div class="calc-left">
+            <span class="eyebrow">🧮 ЕКОНОМІКА ВІД БОГА</span>
+            <h2>Калькулятор «Скільки Рево ти вип’єш по 2 грн?»</h2>
+            <p>Крути повзунок і подивись, скільки бабок ти зекономиш, коли Даня стане мером.</p>
+
+            <label for="revoSlider" class="slider-lbl">
+              Банок на тиждень: <strong id="revoCans">7</strong> шт.
+            </label>
+            <input type="range" id="revoSlider" min="1" max="30" value="7" class="meme-slider" />
+
+            <div class="verdict-pill" id="revoVerdict">
+              Статус: Поважний поціновувач району 😎
+            </div>
+          </div>
+
+          <div class="calc-right">
+            <div class="stat-row">
+              <span>Зараз по 55 грн/рік:</span>
+              <strong class="bad" id="oldPrice">20 020 ₴</strong>
+            </div>
+            <div class="stat-row">
+              <span>При мерові Паролі (2 грн):</span>
+              <strong class="good" id="newPrice">728 ₴</strong>
+            </div>
+            <div class="stat-row total">
+              <span>Твоя чиста вигода в кишеню:</span>
+              <strong class="mega-green" id="savedMoney">19 292 ₴</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lyoha Potuzhnyi -->
+    <section class="section lyoha-section" id="lyoha">
+      <div class="container">
+        <div class="lyoha-card">
+          <div class="lyoha-badge">⚡ ОФІЦІЙНИЙ ГАРАНТ КАМПАНІЇ ⚡</div>
+          <blockquote>
+            «Я, <span>Льоха Потужний</span>, особисто відповідаю за базар: якщо Данило
+            Парола стане мером Новгород-Сіверського — стріпух з альтухами буде стільки,
+            що гугл-карти зависнуть, а Рево по 2 грн потече з кранів замість холодної води.
+            Хто проти — той не потужний!»
+          </blockquote>
+          <div class="lyoha-sig">
+            <div class="lyoha-ava">ЛП</div>
+            <div>
+              <strong>Льоха Потужний</strong>
+              <span>Головний стратег, рішала і начальник виборчого штабу</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Vote Form -->
+    <section class="section vote-section" id="vote">
+      <div class="container vote-grid">
+        <div>
+          <span class="eyebrow">🗳️ ПІДТРИМКА ВІД ДУШІ</span>
+          <h2>Впишися за Даню Паролу!</h2>
+          <p>
+            Залиш своє ім’я, щоб отримати VIP-пропуск на відкриття першої стріпухи
+            та талон на 5 банок Рево по 2 грн у день інавгурації.
+          </p>
+          <div class="supporters-pill">
+            🔥 Вже вписалися: <strong id="memeCount">69 420</strong> пацанів і дівчат
+          </div>
+        </div>
+
+        <form class="meme-form" id="memeForm">
+          <label>Твоє ім’я або погоняло</label>
+          <input type="text" placeholder="Наприклад: Вася Бетон / Саня Турбо" required />
+
+          <label>Твій район у Новгород-Сіверському</label>
+          <input type="text" placeholder="Наприклад: Центр / Біля АТБ" required />
+
+          <label>Чого чекаєш найбільше?</label>
+          <select>
+            <option>🥤 Рево по 2 грн прямо зараз</option>
+            <option>🖤 Стріпухи з альтухами біля дому</option>
+            <option>⚡ Автограф від Льохи Потужного</option>
+          </select>
+
+          <button type="submit" class="btn btn-mega btn-full">
+            🚀 ЗАРЯДИТИ ГОЛОС ЗА ПАРОЛУ!
+          </button>
+
+          <div class="form-ok" id="memeFormOk" hidden>
+            ✅ ЗАРАХОВАНО! Ти офіційно в списку потужних виборців. Чекай на Рево по 2 грн!
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-flex">
+      <span>⚡ Передвиборчий мем-штаб Данила Геннадійовича Пароли • Новгород-Сіверський 2026</span>
+      <span>За підтримки Льохи Потужного 💪</span>
+    </div>
+  </footer>
+
+  <div class="floating-layer" id="floatingLayer" aria-hidden="true"></div>
+  <script src="script.js"></script>
+</body>
+</html>
